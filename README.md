@@ -1,0 +1,1 @@
+Adan Galgalo is an inspiring software developer who has an ambition to gain this important skill in our todays digitial world
